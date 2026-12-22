@@ -2301,5 +2301,36 @@
     ],
     "market_date": "2026-12-18",
     "run_at": "2026-12-19T00:48:27.193315+00:00"
+  },
+  {
+    "items": [
+      {
+        "action": "HOLD_OR_WATCH",
+        "explanation": "HOLD/WATCH: no entry because 2/10 bullish families did not satisfy the 6/10 requirement or the 200-day trend filter Close $731.48 is below the 200-day average ($731.88); the 50-day average ($738.74) is above it; 20-day momentum is +6.4%; RSI(14) is 47.6. Across 100 techniques, 31 are bullish and 2/10 independent families pass. Family scores: absolute_momentum 50%, conditioned_reversal 0%, drawdown_control 90%, dual_ema 20%, dual_sma 20%, high_proximity 80%, price_sma 20%, range_breakout 0%, risk_adjusted_momentum 20%, volatility_regime 10%.",
+        "symbol": "SPY"
+      },
+      {
+        "action": "HOLD_OR_WATCH",
+        "explanation": "HOLD/WATCH: no entry because 1/10 bullish families did not satisfy the 6/10 requirement or the 200-day trend filter Close $677.99 is below the 200-day average ($685.56); the 50-day average ($675.51) is below it; 20-day momentum is +11.6%; RSI(14) is 53.2. Across 100 techniques, 27 are bullish and 1/10 independent families pass. Family scores: absolute_momentum 50%, conditioned_reversal 0%, drawdown_control 60%, dual_ema 20%, dual_sma 10%, high_proximity 50%, price_sma 40%, range_breakout 10%, risk_adjusted_momentum 10%, volatility_regime 20%.",
+        "symbol": "QQQ"
+      },
+      {
+        "action": "HOLD_OR_WATCH",
+        "explanation": "HOLD/WATCH: no entry because 1/10 bullish families did not satisfy the 6/10 requirement or the 200-day trend filter Close $267.59 is below the 200-day average ($278.36); the 50-day average ($271.87) is below it; 20-day momentum is +4.7%; RSI(14) is 40.4. Across 100 techniques, 19 are bullish and 1/10 independent families pass. Family scores: absolute_momentum 40%, conditioned_reversal 0%, drawdown_control 70%, dual_ema 10%, dual_sma 10%, high_proximity 50%, price_sma 0%, range_breakout 0%, risk_adjusted_momentum 0%, volatility_regime 10%.",
+        "symbol": "IWM"
+      },
+      {
+        "action": "HOLD_OR_WATCH",
+        "explanation": "HOLD/WATCH: no entry because 3/10 bullish families did not satisfy the 6/10 requirement or the 200-day trend filter Close $79.98 is below the 200-day average ($81.47); the 50-day average ($80.14) is below it; 20-day momentum is -1.0%; RSI(14) is 54.0. Across 100 techniques, 32 are bullish and 3/10 independent families pass. Family scores: absolute_momentum 10%, conditioned_reversal 0%, drawdown_control 100%, dual_ema 50%, dual_sma 60%, high_proximity 60%, price_sma 20%, range_breakout 0%, risk_adjusted_momentum 0%, volatility_regime 20%.",
+        "symbol": "TLT"
+      },
+      {
+        "action": "HOLD_OR_WATCH",
+        "explanation": "HOLD/WATCH: no entry because 0/10 bullish families did not satisfy the 6/10 requirement or the 200-day trend filter Close $331.29 is below the 200-day average ($392.75); the 50-day average ($354.60) is below it; 20-day momentum is +2.6%; RSI(14) is 50.5. Across 100 techniques, 3 are bullish and 0/10 independent families pass. Family scores: absolute_momentum 10%, conditioned_reversal 0%, drawdown_control 0%, dual_ema 0%, dual_sma 0%, high_proximity 0%, price_sma 0%, range_breakout 0%, risk_adjusted_momentum 0%, volatility_regime 20%.",
+        "symbol": "GLD"
+      }
+    ],
+    "market_date": "2026-12-21",
+    "run_at": "2026-12-22T02:48:03.219708+00:00"
   }
 ]
