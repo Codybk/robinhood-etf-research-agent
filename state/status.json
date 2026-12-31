@@ -1,12 +1,12 @@
 {
   "audit": {
     "ok": true,
-    "records": 100,
-    "tip": "2ff48205acb2e7b624f68ad789085d37beccd4510a61d1f2034f6ea8eda9d591"
+    "records": 101,
+    "tip": "ccabf5f2cd5b626b5923d88b358bbcae74d3bba5c3b6175aa87aa04f431bfe07"
   },
-  "duplicate_market_day": true,
+  "duplicate_market_day": false,
   "live_trading_enabled": false,
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "paper_only": true,
   "providers": {
     "GLD": "Yahoo Finance chart",
@@ -15,5 +15,5 @@
     "SPY": "Yahoo Finance chart",
     "TLT": "Yahoo Finance chart"
   },
-  "run_at": "2026-12-30T02:03:05.115012+00:00"
+  "run_at": "2026-12-31T01:49:59.136788+00:00"
 }
